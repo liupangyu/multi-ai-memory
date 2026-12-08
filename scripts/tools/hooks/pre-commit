@@ -1,0 +1,5 @@
+#!/bin/sh
+# 记忆库 pre-commit 钩子：任何 AI 或人直接 git commit 时，也先扫描敏感信息。
+# 由 init 脚本通过  git config core.hooksPath tools/hooks  启用。Windows 的 Git 自带 sh，同样生效。
+root="$(git rev-parse --show-toplevel)"
+exec bash "$root/tools/scan-secrets.sh" --staged

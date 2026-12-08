@@ -1,0 +1,22 @@
+# 系统垃圾
+.DS_Store
+Thumbs.db
+desktop.ini
+# 编辑器
+.obsidian/workspace*.json
+.vscode/
+*.swp
+*~
+# 敏感文件一律不进仓库
+.env
+.env.*
+*.pem
+*.key
+*.secret
+secrets/
+credentials.json
+*.credentials
+id_rsa*
+# 临时
+*.tmp
+*.bak
